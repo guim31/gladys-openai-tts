@@ -10,6 +10,10 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Changed
+
+- Docs: how to use Ollama's speech models (Phonon) through its OpenAI-compatible endpoint.
+
 ## [1.0.0] - 2026-11-10
 
 ### Added

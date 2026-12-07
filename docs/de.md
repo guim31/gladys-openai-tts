@@ -30,6 +30,10 @@ gesprochen.
   Image `-gpu` mit einer NVIDIA-Karte). Die Texte bleiben bei dir. Kokoro hat
   französische, englische, spanische, italienische, portugiesische, Hindi-,
   japanische und chinesische Stimmen, aber **keine deutsche Stimme**.
+- **Ollama (lokal, kostenlos)**: Ollama ab 0.40.11 stellt seine
+  Sprachmodelle (Phonon) über dieselbe API bereit: Adresse
+  `http://<ollama-host>:11434/v1`, Modell `phonon` (vorher `ollama pull
+phonon`). Derzeit laufen diese Modelle nur auf Macs mit Apple Silicon.
 - **OpenAI (Cloud, kostenpflichtig)**: ein API-Schlüssel von
   [platform.openai.com](https://platform.openai.com/api-keys) mit Guthaben.
   Jeder gesprochene Text geht an OpenAI und wird pro Zeichen berechnet, nach

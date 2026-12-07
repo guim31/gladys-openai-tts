@@ -29,6 +29,10 @@ escenas se pronuncian con esta voz en sus altavoces.
   `-gpu` con una tarjeta NVIDIA). Los textos se quedan en su casa. Kokoro
   tiene voces francesas, inglesas, españolas, italianas, portuguesas, hindi,
   japonesas y chinas, pero **ninguna voz alemana**.
+- **Ollama (local, gratuito)**: Ollama 0.40.11 o posterior sirve sus modelos
+  de voz (Phonon) con la misma API: dirección `http://<host-ollama>:11434/v1`,
+  modelo `phonon` (antes `ollama pull phonon`). Por ahora Ollama solo ejecuta
+  estos modelos en Mac con Apple Silicon.
 - **OpenAI (nube, de pago)**: una clave de API de
   [platform.openai.com](https://platform.openai.com/api-keys) con crédito.
   Cada texto pronunciado se envía a OpenAI y se factura por carácter, según
