@@ -28,6 +28,10 @@ announcements are spoken by it on your speakers.
   `-gpu` image with an NVIDIA card). Texts stay at home. Kokoro has French,
   English, Spanish, Italian, Portuguese, Hindi, Japanese and Chinese voices,
   but **no German voice**.
+- **Ollama (local, free)**: Ollama 0.40.11 or later serves its speech models
+  (Phonon) on the same API: address `http://<ollama-host>:11434/v1`, model
+  `phonon` (`ollama pull phonon` first). For now Ollama runs speech models on
+  Apple Silicon Macs only.
 - **OpenAI (cloud, paid)**: an API key from
   [platform.openai.com](https://platform.openai.com/api-keys) with credit.
   Every text spoken is sent to OpenAI and billed per character, under the
